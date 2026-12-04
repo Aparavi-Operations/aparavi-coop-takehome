@@ -1,0 +1,21 @@
+[project]
+name = "aparavi-coop-takehome"
+version = "0.1.0"
+description = "Mini data sanitization and evaluation pipeline for Aparavi co-op take-home"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = []
+
+[dependency-groups]
+dev = [
+    "pytest>=8.0",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=8.0",
+]
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+testpaths = ["tests"]
