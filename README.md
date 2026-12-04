@@ -2,11 +2,17 @@
 
 **Time budget:** 2 to 3 hours. Stop at 3 hours even if stretch ideas remain, and note what you would do next in `NOTES.md`.
 
-**AI policy:** AI coding assistants (Copilot, Cursor, Claude, ChatGPT, etc.) are allowed and encouraged. You are responsible for every line you submit. In our 30-minute follow-up call, we will walk through your code and ask you to make one small live change.
+**AI policy:** AI coding assistants (Copilot, Cursor, Claude, ChatGPT, etc.) are allowed and encouraged. You are responsible for every line you submit. In our follow-up call, we will walk through your code and ask you to make one small live change.
 
 ## Context
 
 This mini-pipeline mimics a core piece of Aparavi's platform: taking raw enterprise documents, chunking them for a vector database, redacting personal information (PII), and measuring detection quality on labeled data.
+
+## Getting the Code
+
+Click **Use this template** → **Create a new repository** and set it to **Private**, or clone this repository and push it to a new private repository of your own.
+
+Please do not fork this repository. Forks of a public repository are public, so your solution would be visible to other candidates.
 
 ## Quickstart
 
@@ -22,10 +28,12 @@ Or using standard `venv`:
 ```bash
 python3 -m venv .venv
 source .venv/bin/activate
-pip install -e ".[dev]"
+pip install "pytest>=8.0"
 pytest
 python -m src.eval --data data/labeled_docs.jsonl
 ```
+
+Run all commands from the repository root. On a fresh checkout, one test fails and `src.eval` raises `NotImplementedError`. Both are expected: they are part of the tasks below.
 
 ## Repository Layout
 
@@ -46,7 +54,7 @@ aparavi-coop-takehome/
 
 ## Tasks
 
-### 1. Diagnose and fix two bugs in the existing pipeline (`src/pipeline.py` and `src/pii.py`)
+### 1. Diagnose and fix two bugs in the existing pipeline (start in `src/pipeline.py`)
 A QA check flagged that sensitive information is still reaching the final vector database payload on certain documents. Find both root causes, fix them, and add regression tests in `tests/`.
 
 ### 2. Build the evaluation harness (`src/eval.py`)
@@ -64,4 +72,4 @@ Cover:
 
 ## Submission
 
-Push your changes to a private repository (or return a zip or git bundle) at least 2 hours before our debrief call. We care about clear code, reliable tests, and sharp reasoning, not extra features.
+Push your changes to your private repository and share access as described in your interview invitation (or return a zip or git bundle) at least 2 hours before our debrief call. We care about clear code, reliable tests, and sharp reasoning, not extra features.
