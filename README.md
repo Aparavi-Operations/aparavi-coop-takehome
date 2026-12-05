@@ -72,4 +72,9 @@ Cover:
 
 ## Submission
 
-Push your changes to your private repository and share access as described in your interview invitation (or return a zip or git bundle) at least 2 hours before our debrief call. We care about clear code, reliable tests, and sharp reasoning, not extra features.
+Submit by the deadline in your interview invitation, in one of two ways:
+
+- **Private GitHub repository (preferred):** add **brvi** as a collaborator.
+- **Zip or git bundle:** reply to your interview invitation with it attached.
+
+We care about clear code, reliable tests, and sharp reasoning, not extra features.
